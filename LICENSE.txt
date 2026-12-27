@@ -1,0 +1,10 @@
+Meshvela 2.0.2
+Free to use, closed source
+
+You may download, install, run and make backup copies of Meshvela at no charge, including for commercial work. No activation is required. This permission does not grant rights to publish the application's source code, sell the application, or distribute modified versions. All other rights are reserved to the extent allowed by applicable law.
+
+Third-party components remain subject to their own licenses in THIRD-PARTY-NOTICES.txt. These terms do not limit your rights under those licenses. The software is provided as is, without warranties to the extent permitted by law.
+
+Meshvela можно бесплатно скачивать, устанавливать, запускать и сохранять в резервных копиях, в том числе для коммерческой работы. Активация не нужна. Разрешение не включает публикацию исходного кода приложения, продажу программы или распространение изменённых версий. Прочие права сохраняются в пределах применимого законодательства.
+
+Сторонние компоненты сохраняют свои лицензии из THIRD-PARTY-NOTICES.txt. Эти условия не ограничивают права, которые дают такие лицензии. Программа поставляется как есть, без гарантий в пределах, допускаемых законом.
